@@ -1,0 +1,4 @@
+# Dependencias del proyecto.
+# Tkinter y sqlite3 vienen incluidos con Python (no se instalan con pip).
+# En Linux, si falta Tkinter: sudo apt install python3-tk
+matplotlib>=3.5
